@@ -75,3 +75,4 @@ I build backend services, automation pipelines, and tools around the Telegram ec
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=ivanchik-byte&color=0088cc&style=for-the-badge" alt="Profile Views" />
 </p>
+.
